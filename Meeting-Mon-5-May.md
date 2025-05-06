@@ -78,5 +78,5 @@ Method: N calls, M prompts, AND
 
 ### Actions
 
-- Continue on redaction (convert all docs with M-prompts method)
+- Continue on redaction (convert all docs with M-prompts method) \& para retrieval
 - Give more thought on LMPrograms-writing-LMPrograms, and other theoretical conceptions
