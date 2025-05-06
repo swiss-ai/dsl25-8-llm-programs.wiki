@@ -63,6 +63,6 @@ Method: N calls, M prompts, AND
 ### Next steps
 
 - Ensure 100% on institution names and most sensitive (identifying) info
-  - Use regex for emails and IP addresses? and a convential system for 
+  - Use regex for emails and IP addresses? and a classical method for names?
 
-- Show evaluations to a lawyer
+- Show evaluations to a lawyer?
