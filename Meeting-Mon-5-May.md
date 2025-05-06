@@ -66,3 +66,17 @@ Method: N calls, M prompts, AND
   - Use regex for emails and IP addresses? and a classical method for names?
 
 - Show evaluations to a lawyer?
+
+---
+
+### Discussion points
+
+- Discussed status so far
+- Timeline:
+  - Four weeks left - we should have a result for ETH before that so we can get some feedback
+- Out-there-ideas
+
+### Actions
+
+- Continue on redaction (convert all docs with M-prompts method)
+- Give more thought on LMPrograms-writing-LMPrograms, and other theoretical conceptions
