@@ -9,7 +9,8 @@ Progress:
 
 ### Notes
 
-Problem: Claude tends to generate "obvious" AI-related paragraphs
+Problem: Claude tends to generate "obvious" AI-related paragraphs.
+
 Possible solution: k-shot generation based on redacted paragraphs.
 
 Saad & Chofri will work on paragraph retrieval.
